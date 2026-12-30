@@ -1,0 +1,9 @@
+{
+    "id":  "tag-case-scout",
+    "name":  "Tag Case Scout",
+    "minAppVersion":  "1.5.0",
+    "description":  "Find tags that differ only by capitalization.",
+    "author":  "Wave879",
+    "isDesktopOnly":  false,
+    "version":  "0.1.0"
+}
